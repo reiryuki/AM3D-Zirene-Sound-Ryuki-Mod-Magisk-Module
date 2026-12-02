@@ -27,9 +27,9 @@ Equalizer global type sound effect ported from SHARP Aquos SHV33 and integrated 
 
 ## Download Links and Changelog
 
-v3.5 Original UI: https://github.com/reiryuki/AM3D-Zirene-Sound-Ryuki-Mod-Magisk-Module
+v3.5 Original UI: https://move2link.co/a1ac0d6
 
-v3.5 New UI: https://github.com/reiryuki/AM3D-Zirene-Sound-Ryuki-Mod-Magisk-Module
+v3.5 New UI: https://move2link.co/89f2f57
 
 - Fix sepolicy denials
 - New UI variant v0.2:
