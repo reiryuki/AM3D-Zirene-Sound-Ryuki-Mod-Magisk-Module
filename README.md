@@ -35,6 +35,7 @@ v3.5 New UI: https://github.com/reiryuki/AM3D-Zirene-Sound-Ryuki-Mod-Magisk-Modu
 - New UI variant v0.2:
   - Follows audio route change via Android system media player app
   - Support haptic feedback
+  - Minimum SDK 24
 
 v3.4 Original UI: https://move2link.co/145bd57
 
