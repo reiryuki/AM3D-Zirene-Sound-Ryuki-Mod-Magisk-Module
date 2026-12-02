@@ -21,11 +21,20 @@ Equalizer global type sound effect ported from SHARP Aquos SHV33 and integrated 
 ## Requirements
 - arm64-v8a or armeabi-v7a architecture
 - Original UI: Android 4.4 (SDK 19) and up
-- New UI: Android 8.1 (SDK 27) and up
+- New UI: Android 7.0 (SDK 24) and up
 - Legacy HIDL audio service. Usually found in SDK 27 and below and it's different from newer HIDL audio service commonly found in SDK 28 and above. However, there are some ROMs with SDK 28 and above which support legacy HIDL audio service. If your ROM doesn't support legacy HIDL audio service, then you'll experience no sound issue when activating AM3D Zirene Sound.
 - Magisk or Kitsune Mask or KernelSU or Apatch installed
 
 ## Download Links and Changelog
+
+v3.5 Original UI: https://github.com/reiryuki/AM3D-Zirene-Sound-Ryuki-Mod-Magisk-Module
+
+v3.5 New UI: https://github.com/reiryuki/AM3D-Zirene-Sound-Ryuki-Mod-Magisk-Module
+
+- Fix sepolicy denials
+- New UI variant v0.2:
+  - Follows audio route change via Android system media player app
+  - Support haptic feedback
 
 v3.4 Original UI: https://move2link.co/145bd57
 
@@ -75,13 +84,6 @@ v2.16
 - Fix MagiskHide & SUList
 - Fix script bug
 - Update sepolicy rules
-
-v2.15
-- Fix script bug
-- Redirect /sdcard to /data/media/"$UID"
-- Sets system property ro.audio.monitorWindowRotation=true if audio.rotation=1 at optionals.prop
-- Fix MagiskHide & SUList
-- Kitsune Mask detection
 
 ## Download Tutorial
 https://t.me/ryukinotes/97
